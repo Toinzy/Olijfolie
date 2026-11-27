@@ -1,15 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Info Olijfolie 2026</title>
+    <meta name="theme-color" content="#f7f4ea">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
     <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-        iframe { width: 100%; height: 100%; border: none; }
+        :root {
+            --bg: #f7f4ea;
+            --ink: #2c2a1f;
+            --muted: #6b6650;
+            --olive: #5f6b1e;
+            --line: #ddd6bd;
+        }
+        * { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: "Lora", Georgia, serif;
+            font-size: 17px;
+            line-height: 1.65;
+        }
+        main {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 32px 20px 48px;
+        }
+        h1 {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            font-size: clamp(2.2rem, 9vw, 3rem);
+            line-height: 1.1;
+            text-align: center;
+            margin: 0 0 4px;
+            color: var(--olive);
+        }
+        .sub {
+            text-align: center;
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-style: italic;
+            font-size: 1.15rem;
+            color: var(--muted);
+            margin: 0 0 24px;
+        }
+        figure { margin: 0 0 28px; }
+        figure img {
+            display: block;
+            width: 100%;
+            max-height: 70vh;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+        p { margin: 0 0 1.1em; }
+        .facts {
+            margin: 28px 0 0;
+            padding: 18px 0 0;
+            border-top: 1px solid var(--line);
+            display: grid;
+            gap: 10px;
+        }
+        .facts div { display: flex; justify-content: space-between; gap: 16px; }
+        .facts dt { color: var(--muted); }
+        .facts dd { margin: 0; font-weight: 500; text-align: right; }
+        .pdf {
+            display: block;
+            margin: 36px auto 0;
+            width: fit-content;
+            padding: 12px 22px;
+            border: 1px solid var(--olive);
+            border-radius: 999px;
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
     </style>
 </head>
 <body>
-    <iframe src="Info%20olijfolie%202026.pdf"></iframe>
+    <main>
+        <h1>Filos oil</h1>
+        <p class="sub">oogst 2026</p>
+
+        <figure>
+            <img src="Filos2026.jpg" alt="Verse olijfolie die uit de pers stroomt" width="1200" height="1600">
+        </figure>
+
+        <p>Filos (vriend) olijfolie is afkomstig van olijven van onze olijfgaard in Palekastro-Kreta. De variëteit is Koroneiki, dit is de beroemdste voor kwalitatieve olijfolieproductie in Griekenland.</p>
+
+        <p>De Koroneiki olijf staat ook wel bekend als de koning onder de olijven en heeft een zeer hoog gehalte aan polyfenolen, de chemische stoffen die in planten voorkomen en die het risico op hartziekten en kanker kunnen verminderen.</p>
+
+        <p>Olijfolie geproduceerd van 100% Koroneiki olijven is een echte zeldzaamheid onder de olijfolies. Olijven van de Koroneiki-variëteit zijn kleine en stevige olijven. Ze staan bekend om hun fruitige karakter, dat de basis vormt van deze heerlijke, fruitige maar niet bittere olijfolie met aroma’s van gras en peper in de mond.</p>
+
+        <p>Met zorg hebben we de Koroneiki olijven vroeg in november geoogst. Ze ondergaan een koude persing, waarbij de natuurlijke smaken en aroma’s volledig behouden blijven. De olijfolie wordt ongefilterd gelaten, zodat je kunt genieten van de pure essentie van de Koroneiki olijven.</p>
+
+        <dl class="facts">
+            <div><dt>Oogst en persing</dt><dd>november 2026</dd></div>
+            <div><dt>Botteling</dt><dd>december 2026</dd></div>
+            <div><dt>Aciditeit</dt><dd>0,4% (Extra vierge olijfolie)</dd></div>
+        </dl>
+
+        <a class="pdf" href="Info%20olijfolie%202026.pdf">Bekijk als PDF</a>
+    </main>
 </body>
 </html>
